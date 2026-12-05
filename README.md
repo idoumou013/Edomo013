@@ -67,17 +67,6 @@ Building practical projects, learning new technologies, and improving one step a
 | Blue Message | Offline messaging app concept | Python, Kivy |
 | Web Experiments | Interactive browser projects | HTML, CSS, JavaScript |
 
-## 📈 GitHub Statistics
-
-<!-- Replace YOUR_GITHUB_USERNAME with your GitHub username -->
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=idoumou013&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=idoumou013&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
 
 ## 🤝 Connect With Me
 
