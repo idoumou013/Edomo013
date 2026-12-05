@@ -41,15 +41,15 @@ I'm building projects as I learn. Here are some areas I'm working on:
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Edoumou013&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Edoumou013&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
 
 ## 🤝 Connect With Me
 
-- GitHub: [@YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)
+- GitHub: [@Edoumou013](https://github.com/Edoumou013)
 - Email: Add your public contact email here
 
 ---
