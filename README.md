@@ -81,7 +81,7 @@ Building practical projects, learning new technologies, and improving one step a
 
 ## 🤝 Connect With Me
 
-- GitHub: [@]idoumou013(https://github.com/idoumou013)
+- GitHub: [@idoumou013](https://github.com/idoumou013)
 - Email: idoumou013@gmail.com
 
 ---
