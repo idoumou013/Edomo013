@@ -73,15 +73,15 @@ Building practical projects, learning new technologies, and improving one step a
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Edoumou013&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=idoumou013&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Edoumou013&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=idoumou013&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
 
 ## 🤝 Connect With Me
 
-- GitHub: [@YOUR_GITHUB_USERNAME](https://github.com/Edoumou013)
+- GitHub: [@]idoumou013(https://github.com/idoumou013)
 - Email: idoumou013@gmail.com
 
 ---
