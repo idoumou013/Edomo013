@@ -72,7 +72,7 @@ Building practical projects, learning new technologies, and improving one step a
 
 - GitHub: [@idoumou013](https://github.com/idoumou013)
 - Email: idoumou013@gmail.com
-
+- linkedin : [https://www.linkedin.com/in/idoumou-mohamed-el-amin-a042663a3/]
 ---
 
 <div align="center">
